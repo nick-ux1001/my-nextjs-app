@@ -26,7 +26,7 @@ export default function LoginPage() {
   return (
     <main className="flex min-h-screen items-center justify-center bg-gray-100 p-4">
       <div className="w-full max-w-md rounded-xl bg-white p-8 shadow-md">
-        <h1 className="mb-2 text-2xl font-bold text-gray-800">Welcome Back</h1>
+        <h1 className="mb-2 text-2xl font-bold text-gray-800">Come Back Please</h1>
         <p className="mb-6 text-sm text-gray-500">
           Sign in to access the main dashboard
         </p>
@@ -66,7 +66,7 @@ export default function LoginPage() {
 
           <button
             type="submit"
-            className="w-full rounded-lg bg-blue-600 py-2.5 font-semibold text-white transition hover:bg-blue-700"
+            className="w-full rounded-lg bg-green-600 py-2.5 font-semibold text-white transition hover:bg-green-700"
           >
             Log In
           </button>
